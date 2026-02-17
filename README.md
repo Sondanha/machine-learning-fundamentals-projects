@@ -89,6 +89,8 @@ API 토큰(`kaggle.json`)은 절대 GitHub에 업로드하지 마세요.
 - 학습된 모델을 `joblib`로 저장
 - Gradio 또는 Streamlit을 활용한 간단한 예측 인터페이스 구현
 
+  ![Gradio Demo](assets\Telco.gif)
+
 <br>
 
 > 단순히 모델을 학습하는 것에서 끝나는 것이 아니라
